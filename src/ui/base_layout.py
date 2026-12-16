@@ -42,6 +42,7 @@ def style_base_layout():
 
             @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap');
             @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+            @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 
             /* Hide Streamlit top bar */
@@ -71,21 +72,25 @@ def style_base_layout():
 
             /* Headings */
 
-            h1 {
-                font-family: 'Climate Crisis', sans-serif !important;
-                font-size: 3.5rem !important;
-                line-height: 1.1 !important;
-                margin-bottom: 0rem !important;
-                color: #1F2937 !important;
-            }
+           h1 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 3.2rem !important;
+    font-weight: 800 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -1.8px !important;
+    margin-bottom: 0.5rem !important;
+    color: #111827 !important;
+}
 
-            h2 {
-                font-family: 'Climate Crisis', sans-serif !important;
-                font-size: 2rem !important;
-                line-height: 0.9 !important;
-                margin-bottom: 0rem !important;
-                color: #1F2937 !important;
-            }
+h2 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 2.1rem !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    letter-spacing: -0.8px !important;
+    margin-bottom: 0.5rem !important;
+    color: #1F2937 !important;
+}
 
             h3, h4, h5, h6 {
                 font-family: 'Outfit', sans-serif !important;
@@ -95,10 +100,29 @@ def style_base_layout():
 
             /* Paragraphs */
 
-            p, label {
-                font-family: 'Outfit', sans-serif !important;
-                color: #374151 !important;
-            }
+           
+
+               p, label {
+                            font-family: 'Outfit', sans-serif !important;
+                            font-weight: 500 !important;
+                            color: var(--text-color) !important;
+                            text-shadow: 0px 1px 3px rgba(128, 128, 128, 0.25) !important;
+                        }
+
+                    /* White Background */
+                    .light-theme p,
+                    .light-theme label {
+                        color: white !important;
+                        text-shadow: none !important;
+                    }
+
+                    /* Black Background */
+                    .dark-theme p,
+                    .dark-theme label {
+                        color: white !important;
+                        text-shadow: 0px 1px 4px rgba(128, 128, 128, 0.7) !important;
+                    }
+
 
 
             /* Buttons - Primary */
@@ -129,7 +153,7 @@ def style_base_layout():
 
             button[kind="tertiary"] {
                 border-radius: 1.5rem !important;
-                background-color: #000000 !important;
+                background-color: #FFCCCB!important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border: none !important;
